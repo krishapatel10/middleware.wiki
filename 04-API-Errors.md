@@ -1,5 +1,5 @@
 
-# 04 API: Error Handling
+
 
 All endpoints follow a consistent error response format.
 
