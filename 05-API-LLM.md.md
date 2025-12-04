@@ -23,7 +23,7 @@ Calls the LLM service, validates the response, and returns structured JSON.
 Does not create or update database records.
 
 
-## Request Body
+Request Body
 
 ```json
 {
