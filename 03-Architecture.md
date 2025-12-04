@@ -1,4 +1,4 @@
-# 03 System Architecture
+
 
 This page describes the core components of the Expertiza–LLM Middleware and how they interact with Expertiza, the database, and the LLM provider.
 
