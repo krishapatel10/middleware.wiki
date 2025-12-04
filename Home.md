@@ -1,17 +1,15 @@
-# Expertiza–LLM Middleware Documentation
+# Expertiza - LLM Middleware Documentation
 
 Welcome to the documentation for the Expertiza–LLM Middleware, a FastAPI-based service that connects the Expertiza peer-review system with modern Large Language Models (LLMs).
 
 This site contains architecture details, setup instructions, API references, and developer guides.
 
----
 
 ## 1. Introduction
 - [Introduction & Overview](01-Introduction.md)
 - [Key Features](01-Introduction.md#key-features)
 - [Architecture Overview](01-Introduction.md#architecture-overview)
 
----
 
 ## 2. Getting Started
 - [Installation Guide](02-Getting-Started.md#installation)
@@ -19,7 +17,6 @@ This site contains architecture details, setup instructions, API references, and
 - [Running with Docker](02-Getting-Started.md#running-with-docker)
 - [Local Development](02-Getting-Started.md#running-locally-without-docker)
 
----
 
 ## 3. System Architecture
 - [Component Overview](03-Architecture.md#component-overview)
@@ -27,7 +24,6 @@ This site contains architecture details, setup instructions, API references, and
 - [Background Job Processing](03-Architecture.md#background-job-processing)
 - [Architecture & Sequence Diagrams](03-Architecture.md#diagrams)
 
----
 
 ## 4. API Reference
 
@@ -37,18 +33,16 @@ This site contains architecture details, setup instructions, API references, and
 - [POST /reviews/{id}/accept — Accept Review](04-API-Reviews.md#post-reviewsidaccept)
 - [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews.md#post-reviewsidtrigger)
 
-
 ### LLM API
-- [POST /llmreview — Direct LLM Call](05-API-LLM.md#llmreview)
+- [POST /llmreview — Direct LLM Call](05-API-LLM.md#post-llmreview)
 
 ### Authentication
-- [JWT Auth](04-API-Auth.md)
+- [JWT Authentication](04-API-Auth.md)
 
 ### Error Handling
-- [Error Structures](04-API-Errors.md)
-- [Common Errors](04-API-Errors.md#common-errors)
+- [Error Response Format](04-API-Errors.md#standard-error-format)
+- [Common Errors](04-API-Errors.md#common-error-codes)
 
----
 
 ## 5. Data Model
 - [Database Schema Overview](06-Data-Model.md)
