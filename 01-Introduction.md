@@ -86,7 +86,7 @@ flowchart TD
 
 ```
 ### Core Components
-```
+
 Component | Description
 --------- | -----------
 API Layer (FastAPI) | Exposes REST endpoints
@@ -95,7 +95,7 @@ Background Worker | Processes queued LLM jobs asynchronously
 PostgreSQL Database | Stores reviews and LLM results
 Authentication Layer | Uses JWT for secure access
 Docker Deployment | Ensures consistent runtime environment
-```
+
 
 ## Review Processing Lifecycle
 
