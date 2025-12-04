@@ -1,8 +1,7 @@
-# 03 — System Architecture
+# 03 System Architecture
 
 This page describes the core components of the Expertiza–LLM Middleware and how they interact with Expertiza, the database, and the LLM provider.
 
----
 
 ## Component Overview
 
@@ -35,37 +34,36 @@ The middleware consists of several primary components:
 - Provides consistent development and deployment environments.
 - Uses docker-compose to orchestrate API and database services.
 
----
 
 ## Request Flow
 
 The typical sequence for processing a review request is:
-
-Expertiza Application
-|
-| POST /reviews (review_text)
-v
-Middleware API
-|
-| Save review to database
-| Queue background job
-v
-Background Worker
-|
-| Build prompt
-| Call LLM provider
-v
-LLM Provider
-|
-| Return structured response
-v
+```
+ Expertiza Application
+         |
+         | POST /reviews (review_text)
+         v
+    Middleware API
+         |
+         | Save review to database
+         | Queue background job
+         v
+  Background Worker
+         |
+         | Build prompt
+         | Call LLM provider
+         v
+    LLM Provider
+         |
+         | Return structured response
+         v
 Middleware updates review record
-|
-| GET /reviews/{id}
-v
-Expertiza retrieves processed feedback
+         |
+         | GET /reviews/{id}
+         v
+Expertiza retrieves processed feedback 
+```
 
----
 
 ## Background Job Processing
 
@@ -82,12 +80,11 @@ Reprocessing may be triggered manually through:
 
 POST /reviews/{id}/trigger
 
----
 
 ## Architecture & Sequence Diagrams
 
 ### High-Level Architecture
-
+```
 ┌────────────────────┐
 |      Expertiza     |
 |     (Rails App)    |
@@ -96,45 +93,45 @@ POST /reviews/{id}/trigger
           | HTTP Requests
           v
 ┌────────────────────┐
-| FastAPI Server |
-| - API Endpoints |
-| - JWT Auth |
+|   FastAPI Server   |
+| - API Endpoints    |
+|    - JWT Auth      |
 └─────────┬──────────┘
-|
-| Database Operations
-v
+          |
+          | Database Operations
+          v
 ┌────────────────────┐
-| PostgreSQL DB |
+|    PostgreSQL DB.  |
 └────────────────────┘
+```
 Background Worker:
 
 Reads queued jobs
 Calls LLM Service
 Saves results
 
----
-
 ### Sequence Diagram (Review Creation)
 
-Expertiza Middleware Worker LLM Provider
-| POST /reviews |
-|-------------->|
-| | Store to DB (status=queued)
-| |--------------------------->|
-| | |
-| | Background job |
-| |<---------------------------|
-| |
-| | Prompt ------------->|
-| | |
-| | Response <------------|
-| |
-| | Update DB (status=complete)
-| |
-| GET /reviews/{id} |
-|<--------------|
+```mermaid
+sequenceDiagram
+    participant E as Expertiza
+    participant M as Middleware
+    participant W as Worker
+    participant L as LLM Provider
 
----
+    E ->> M: POST /reviews
+    M ->> M: Store to DB (status = queued)
+    M ->> W: Queue background job
+
+    W ->> L: Prompt
+    L ->> W: Response
+
+    W ->> M: Update DB (status = complete)
+
+    E ->> M: GET /reviews/{id}
+    M ->> E: Return processed review
+```
+
 
 ## Key Design Principles
 
