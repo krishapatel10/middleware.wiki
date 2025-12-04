@@ -67,21 +67,23 @@ Allows experimentation with new prompting strategies or evaluation pipelines.
 
 
 ## Architecture Overview
-```
-Expertiza (Rails App)
-|
-| POST /reviews
-v
-Middleware (FastAPI)
-Stores review in PostgreSQL
-Queues async job
-  |
-  | LLM call
-  v
-LLM Provider (Gemini, etc.)
-Processes text
-Returns structured JSON
-Middleware stores result → Expertiza fetches via GET /reviews/{id}
+```mermaid
+flowchart TD
+  E["Expertiza (Rails App)"]
+  API[FastAPI Middleware]
+  DB[(PostgreSQL DB)]
+  W[Background Worker]
+  LLM["LLM Provider (OpenAI / Anthropic / Gemini)"]
+
+  E -->|POST /reviews| API
+  API -->|save & enqueue| DB
+  API -->|enqueue job| W
+  W -->|call: prompt + params| LLM
+  LLM -->|structured JSON| W
+  W -->|update review| DB
+  E -->|"GET /reviews/{id}"| API
+  API -->|read| DB
+
 ```
 ### Core Components
 ```
