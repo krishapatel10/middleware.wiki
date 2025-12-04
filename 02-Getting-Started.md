@@ -27,7 +27,7 @@ cd middleware
 
 Create your environment file from the example and update values:
 ```bash
-cp .env
+cp .env.example .env
 ```
 **Required variables:**
 
