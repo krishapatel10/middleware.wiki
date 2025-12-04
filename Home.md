@@ -50,17 +50,17 @@ This site contains architecture details, setup instructions, API references, and
 
 ---
 
-## 6. LLM Processing Pipeline
-- [Prompt Templates](07-LLM-Processing.md#prompt-templates)
-- [Retry & Parsing Logic](07-LLM-Processing.md#retry-mechanism)
-- [Model Selection](07-LLM-Processing.md#model-selection)
+<!-- ## 6. LLM Processing Pipeline 
+ [Prompt Templates](07-LLM-Processing.md#prompt-templates)
+ [Retry & Parsing Logic](07-LLM-Processing.md#retry-mechanism)
+ [Model Selection](07-LLM-Processing.md#model-selection)
 
 ---
 
 ## 7. Deployment & Operations
-- [Deployment Guide](08-Deployment.md#deployment-guide)
-- [Scaling Workers](08-Deployment.md#scaling)
-- [Monitoring & Logging](08-Deployment.md#monitoring)
+[Deployment Guide](08-Deployment.md#deployment-guide)
+ [Scaling Workers](08-Deployment.md#scaling)
+[Monitoring & Logging](08-Deployment.md#monitoring)
 
 ---
 
@@ -81,4 +81,5 @@ This site contains architecture details, setup instructions, API references, and
 ## 10. Appendix
 - [Environment Variable Reference](11-Appendix.md#environment-variable-reference)
 - [Example JSON Requests](11-Appendix.md#example-requests)
-- [Troubleshooting](11-Appendix.md#troubleshooting)
+- [Troubleshooting](11-Appendix.md#troubleshooting)-->
+
