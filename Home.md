@@ -6,7 +6,7 @@ This site contains architecture details, setup instructions, API references, and
 
 
 ## 1. Introduction
-- [Introduction & Overview](01-Introduction.md)
+- [Introduction & Overview](01-Introduction)
 - [Key Features](01-Introduction.md#key-features)
 - [Architecture Overview](01-Introduction.md#architecture-overview)
 
