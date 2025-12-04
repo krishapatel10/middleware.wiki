@@ -1,4 +1,3 @@
-# 05 Data Model
 
 This page describes the main database structure used by the middleware.
 
@@ -41,7 +40,7 @@ CREATE TABLE reviews (
 );
 ```
 ### Example SQLAlchemy Model
-```
+```python
 from sqlalchemy import Column, Integer, Text, String, Numeric, JSON, DateTime, func
 from sqlalchemy.ext.declarative import declarative_base
 
