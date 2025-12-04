@@ -19,7 +19,7 @@ Documentation Overview
 > * [[03 Architecture#background-jobs | Background Job Processing]]
 > * [[03 Architecture#diagrams | Architecture & Sequence Diagrams]]
 4. API Reference
-Reviews API
+> **Reviews API**
 > * [[04 API - Reviews#create-review | POST /reviews — Create Review]]
 > * [[04 API - Reviews#get-review | GET /reviews/{id} — Get Review]]
 > * [[04 API - Reviews#accept-review | POST /reviews/{id}/accept — Accept Review]]
