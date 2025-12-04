@@ -19,15 +19,13 @@ The Review record stores the original review, LLM output, and lifecycle state.
 | created_at        | timestamp | Record creation time |
 | updated_at        | timestamp | Last updated time |
 
----
 
-## Review Lifecycle
+### Review Lifecycle
 
 queued → processing → complete → accepted
 
----
 
-## Example SQL (PostgreSQL)
+### Example SQL (PostgreSQL)
 
 ```sql
 CREATE TABLE reviews (
@@ -42,7 +40,7 @@ CREATE TABLE reviews (
   updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 ```
-## Example SQLAlchemy Model
+### Example SQLAlchemy Model
 ```
 from sqlalchemy import Column, Integer, Text, String, Numeric, JSON, DateTime, func
 from sqlalchemy.ext.declarative import declarative_base
