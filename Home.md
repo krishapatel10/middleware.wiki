@@ -5,9 +5,10 @@ This site contains architecture details, API specifications, setup guides, devel
 
 Documentation Overview
 1. Introduction
-> * [[01 Introduction | Introduction & Overview]]
-> * [[01 Introduction#key-features | Key Features]]
-> * [[01 Introduction#architecture-overview | Architecture Overview]]
+> * [Introduction & Overview](01-Introduction.md)
+> * [Key Features](01-Introduction.md#key-features)
+> * [Architecture Overview](01-Introduction.md#architecture-overview)
+
 2. Getting Started
 > * [[02 Getting Started | Installation Guide]]
 > * [[02 Getting Started#environment-variables | Environment Variables]]
