@@ -45,8 +45,8 @@ This site contains architecture details, setup instructions, API references, and
 
 
 ## 5. Data Model
-- [Database Schema Overview](06-Data-Model.md)
-- [Review Lifecycle](06-Data-Model.md#review-lifecycle)
+- [Database Schema Overview](05-Data-Model.md#review-table)
+- [Review Lifecycle](05-Data-Model.md#review-lifecycle)
 
 ---
 
