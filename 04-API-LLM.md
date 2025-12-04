@@ -1,4 +1,4 @@
-# 04 API: LLM Review
+
 
 This page documents the endpoint used to directly call the LLM service.  
 This endpoint is typically used internally or for testing.
@@ -46,7 +46,7 @@ classDiagram
     LLMReviewRequest : max_attempts (optional)
 ```
 Response (200 OK)
-```
+```json
 {
   "improved_feedback": "The explanation could be clearer. Consider referencing the rubric directly to justify your points.",
   "score_suggestion": 3,
@@ -56,7 +56,7 @@ Response (200 OK)
 ```
 ## Error (422 Unprocessable Entity)
 Returned when the model fails to return valid JSON after all attempts.
-```
+```json
 {
   "error": {
     "code": "INVALID_MODEL_OUTPUT",
@@ -67,7 +67,7 @@ Returned when the model fails to return valid JSON after all attempts.
 ```
 ## Error (502 Bad Gateway)
 Returned when the LLM provider fails or is unreachable.
-```
+```json
 {
   "error": {
     "code": "LLM_PROVIDER_ERROR",
