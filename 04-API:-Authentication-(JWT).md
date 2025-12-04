@@ -1,4 +1,4 @@
-# 04 API: Authentication (JWT)
+
 
 All API endpoints require a valid JWT passed in the header:
 
