@@ -13,14 +13,13 @@ The middleware verifies:
 
 ### Expected Claims
 
-```
 | Claim        |                           Description                |
 |--------------|------------------------------------------------------|
 | `iss`        | Must match the configured issuer (e.g., "expertiza") |
 | `exp`        |                     Token expiration                 |
 | `role`.      |         Optional: reviewer, system, instructor       |
 |`reviewer_id` |    Optional: identifies the requesting user.         |
-```
+
 ### Error (401 Unauthorized)
 
 ```json
