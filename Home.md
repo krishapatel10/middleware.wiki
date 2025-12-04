@@ -32,7 +32,7 @@ This site contains architecture details, setup instructions, API references, and
 ## 4. API Reference
 
 ### Reviews API
-- [POST /reviews — Create Review](04-API-Reviews.md#create-review)
+- [POST /reviews — Create Review](04-API-Reviews.md#post-review)
 - [GET /reviews/{id} — Get Review](04-API-Reviews.md#get-review)
 - [POST /reviews/{id}/accept — Accept Review](04-API-Reviews.md#accept-review)
 - [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews.md#trigger-reprocessing)
