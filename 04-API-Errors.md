@@ -21,7 +21,7 @@ All endpoints follow a consistent error response format.
 **INVALID_PAYLOAD**
 
 Request body is missing fields or fails schema validation.
-```
+```json
 {
   "error": {
     "code": "INVALID_PAYLOAD",
@@ -32,7 +32,7 @@ Request body is missing fields or fails schema validation.
 **UNAUTHORIZED**
 
 JWT missing or invalid.
-```
+```json
 {
   "error": {
     "code": "UNAUTHORIZED",
@@ -43,7 +43,7 @@ JWT missing or invalid.
 **NOT_FOUND**
 
 Requested review does not exist.
-```
+```json
 {
   "error": {
     "code": "NOT_FOUND",
@@ -54,7 +54,7 @@ Requested review does not exist.
 **LLM_ERROR**
 
 Model returned invalid or unusable output.
-```
+```json
 {
   "error": {
     "code": "LLM_ERROR",
@@ -66,7 +66,7 @@ Model returned invalid or unusable output.
 **PROVIDER_FAILURE**
 
 The LLM provider failed or was unreachable.
-```
+```json
 {
   "error": {
     "code": "PROVIDER_FAILURE",
@@ -77,7 +77,7 @@ The LLM provider failed or was unreachable.
 **RATE_LIMIT**
 
 Too many requests.
-```
+```json
 {
   "error": {
     "code": "RATE_LIMIT",
