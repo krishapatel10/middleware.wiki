@@ -24,7 +24,7 @@ Documentation Overview
 > * [[04 API - Reviews#get-review | GET /reviews/{id} — Get Review]]
 > * [[04 API - Reviews#accept-review | POST /reviews/{id}/accept — Accept Review]]
 > * [[04 API - Reviews#trigger-reprocess | POST /reviews/{id}/trigger — Trigger Reprocessing]]
-> **LLM API**
+1. > **LLM API**
 > * [[05 API - LLM#llmreview | POST /llmreview — Direct LLM Call]]
 > **Authentication**
 > * [[04 API - Auth | JWT Authentication]]
