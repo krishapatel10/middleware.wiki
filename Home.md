@@ -24,11 +24,11 @@ Reviews API
 > * [[04 API - Reviews#get-review | GET /reviews/{id} — Get Review]]
 > * [[04 API - Reviews#accept-review | POST /reviews/{id}/accept — Accept Review]]
 > * [[04 API - Reviews#trigger-reprocess | POST /reviews/{id}/trigger — Trigger Reprocessing]]
-> * **LLM API**
+> LLM API
 > * [[05 API - LLM#llmreview | POST /llmreview — Direct LLM Call]]
-> * **Authentication**
+> Authentication
 > * [[04 API - Auth | JWT Authentication]]
-> * **Errors**
+> Errors
 > * [[04 API - Errors | Error Handling & Common Responses]]
 5. Data Model
 > * [[06 Data Model | Database Schema Overview]]
