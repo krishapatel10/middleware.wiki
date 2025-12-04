@@ -32,10 +32,11 @@ This site contains architecture details, setup instructions, API references, and
 ## 4. API Reference
 
 ### Reviews API
-- [POST /reviews — Create Review](04-API-Reviews.md#POST /reviews)
-- [GET /reviews/{id} — Get Review](04-API-Reviews.md#get-review)
-- [POST /reviews/{id}/accept — Accept Review](04-API-Reviews.md#accept-review)
-- [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews.md#trigger-reprocessing)
+- [POST /reviews — Create Review](04-API-Reviews.md#post-reviews)
+- [GET /reviews/{id} — Get Review](04-API-Reviews.md#get-reviewsid)
+- [POST /reviews/{id}/accept — Accept Review](04-API-Reviews.md#post-reviewsidaccept)
+- [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews.md#post-reviewsidtrigger)
+
 
 ### LLM API
 - [POST /llmreview — Direct LLM Call](05-API-LLM.md#llmreview)
