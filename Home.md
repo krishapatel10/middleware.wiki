@@ -10,10 +10,7 @@ Documentation Overview
 > * [Architecture Overview](01-Introduction.md#architecture-overview)
 
 2. Getting Started
-> * [[02 Getting Started | Installation Guide]]
-> * [[02 Getting Started#environment-variables | Environment Variables]]
-> * [[02 Getting Started#run-with-docker | Running with Docker]]
-> * [[02 Getting Started#local-development | Local Development Setup]]
+> * [Getting Started](02-Getting-Started.md)
 3. System Architecture
 > * [[03 Architecture | Component Overview]]
 > * [[03 Architecture#request-flow | Request Flow (Expertiza → Middleware → LLM)]]
