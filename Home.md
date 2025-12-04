@@ -7,46 +7,46 @@ This site contains architecture details, setup instructions, API references, and
 
 ## 1. Introduction
 - [Introduction & Overview](01-Introduction)
-- [Key Features](01-Introduction.md#key-features)
-- [Architecture Overview](01-Introduction.md#architecture-overview)
+- [Key Features](01-Introduction#key-features)
+- [Architecture Overview](01-Introduction#architecture-overview)
 
 
 ## 2. Getting Started
-- [Installation Guide](02-Getting-Started.md#installation)
-- [Environment Variables](02-Getting-Started.md#environment-variables)
-- [Running with Docker](02-Getting-Started.md#running-with-docker)
-- [Local Development](02-Getting-Started.md#running-locally-without-docker)
+- [Installation Guide](02-Getting-Started#installation)
+- [Environment Variables](02-Getting-Started#environment-variables)
+- [Running with Docker](02-Getting-Started#running-with-docker)
+- [Local Development](02-Getting-Started#running-locally-without-docker)
 
 
 ## 3. System Architecture
-- [Component Overview](03-Architecture.md#component-overview)
-- [Request Flow](03-Architecture.md#request-flow)
-- [Background Job Processing](03-Architecture.md#background-job-processing)
-- [Architecture & Sequence Diagrams](03-Architecture.md#diagrams)
+- [Component Overview](03-Architecture#component-overview)
+- [Request Flow](03-Architecture#request-flow)
+- [Background Job Processing](03-Architecture#background-job-processing)
+- [Architecture & Sequence Diagrams](03-Architecture#diagrams)
 
 
 ## 4. API Reference
 
 ### Reviews API
-- [POST /reviews — Create Review](04-API-Reviews.md#post-reviews)
-- [GET /reviews/{id} — Get Review](04-API-Reviews.md#get-reviewsid)
-- [POST /reviews/{id}/accept — Accept Review](04-API-Reviews.md#post-reviewsidaccept)
-- [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews.md#post-reviewsidtrigger)
+- [POST /reviews — Create Review](04-API-Reviews#post-reviews)
+- [GET /reviews/{id} — Get Review](04-API-Reviews#get-reviewsid)
+- [POST /reviews/{id}/accept — Accept Review](04-API-Reviews#post-reviewsidaccept)
+- [POST /reviews/{id}/trigger — Trigger Reprocessing](04-API-Reviews#post-reviewsidtrigger)
 
 ### LLM API
-- [POST /llmreview — Direct LLM Call](05-API-LLM.md#post-llmreview)
+- [POST /llmreview — Direct LLM Call](05-API-LLM#post-llmreview)
 
 ### Authentication
-- [JWT Authentication](04-API-Auth.md)
+- [JWT Authentication](04-API-Auth)
 
 ### Error Handling
-- [Error Response Format](04-API-Errors.md#standard-error-format)
-- [Common Errors](04-API-Errors.md#common-error-codes)
+- [Error Response Format](04-API-Errors#standard-error-format)
+- [Common Errors](04-API-Errors#common-error-codes)
 
 
 ## 5. Data Model
-- [Database Schema Overview](05-Data-Model.md#review-table)
-- [Review Lifecycle](05-Data-Model.md#review-lifecycle)
+- [Database Schema Overview](05-Data-Model.#review-table)
+- [Review Lifecycle](05-Data-Model#review-lifecycle)
 
 ---
 
