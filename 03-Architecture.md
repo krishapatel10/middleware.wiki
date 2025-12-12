@@ -7,7 +7,7 @@ The middleware consists of six main components. Each of them plays a specific ro
 ### Flow of middle ware 
 
 1. **Expertiza Sends Review:**   
-Expertiza submits a review through the API to middleware whenever it needs an LLM-processed review.   → See: [Request Flow](#request-flow)
+Expertiza submits a review through the API to middleware whenever it needs an LLM-processed review.   → See: [Request Flow](01-Introduction#architecture-overview)
 
 2. **FastAPI Application Receives Request**  
    The middleware validates input and stores the review in PostgreSQL.  → See: [FastAPI Application](#1-fastapi-application)
